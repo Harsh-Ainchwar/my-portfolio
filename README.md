@@ -4,7 +4,7 @@ A personal portfolio website showcasing my skills, projects, education, and expe
 
 ## Live Demo
 
-[View My Portfolio](YOUR_DEPLOYED_VERCEL_URL)
+[View My Portfolio](https://my-portfolio-one-theta-41.vercel.app)
 
 ## About
 
@@ -75,7 +75,3 @@ Open the local URL shown in your terminal.
 - GitHub: https://github.com/Harsh-Ainchwar
 - LinkedIn: [YOUR_LINKEDIN_PROFILE_URL](https://www.linkedin.com/in/harsh-ainchwar/)
 - Email: harshainchwar246@gmail.com
-
----
-
-Built with React.js and Tailwind CSS.

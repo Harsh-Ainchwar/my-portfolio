@@ -11,7 +11,7 @@ export default function Education() {
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
         <SectionHeading
           title="Education"
-          subtitle="Academic background and certifications"
+          subtitle="Academic background"
         />
 
         <div className="grid gap-6 md:grid-cols-2">
