@@ -1,16 +1,81 @@
-# React + Vite
+# Personal Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A personal portfolio website showcasing my skills, projects, education, and experience as a Computer Engineering student and aspiring Software Developer.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View My Portfolio](YOUR_DEPLOYED_VERCEL_URL)
 
-## React Compiler
+## About
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Hi, I'm Harsh Ainchwar, a Computer Engineering student passionate about software development and building practical web applications.
 
-## Expanding the Oxlint configuration
+I have experience with Java, JavaScript, and the MERN stack. I enjoy learning new technologies and developing applications that solve real-world problems.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Technologies Used
+
+- React.js
+- Vite
+- JavaScript (ES6+)
+- Tailwind CSS v4
+- Lucide React
+- EmailJS
+- Git & GitHub
+
+## Features
+
+- Responsive design for desktop, tablet, and mobile.
+- Personal introduction and about section.
+- Technical skills showcase.
+- Projects and internship experience.
+- Education and certification details.
+- Contact form integrated with EmailJS.
+- GitHub and LinkedIn links.
+
+## Projects
+
+The portfolio showcases some of my development projects:
+
+1. AtithiStay – Accommodation Listing Application
+2. Store Rating System
+
+
+## Run Locally
+
+Follow these steps to run the project on your computer.
+
+**1. Clone the repository**
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+**2. Navigate to the project folder**
+
+```bash
+cd my-portfolio
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in your terminal.
+
+## Contact
+
+- GitHub: https://github.com/Harsh-Ainchwar
+- LinkedIn: [YOUR_LINKEDIN_PROFILE_URL](https://www.linkedin.com/in/harsh-ainchwar/)
+- Email: harshainchwar246@gmail.com
+
+---
+
+Built with React.js and Tailwind CSS.
